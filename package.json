@@ -113,7 +113,6 @@
     "limiter": "^3.0.0",
     "lodash": "^4.17.21",
     "mock-socket": "^9.3.1",
-    "moment": "^2.29.4",
     "playwright": "^1.50.1",
     "prettier": "^3.0.1",
     "re-resizable": "^6.9.9",
@@ -154,5 +153,8 @@
     "workbox-webpack-plugin": "^7.0.0",
     "zustand": "^5.0.3"
   },
-  "false": {}
+  "false": {},
+  "dependencies": {
+    "dayjs": "^1.11.21"
+  }
 }
